@@ -1,3 +1,5 @@
+**This project has moved to https://github.com/openSUSE/cepces**
+
 # Overview
 
 `cepces` is an application for enrolling certificates through CEP and CES. It currently requires [certmonger][certmonger] to operate, but may eventually be extended to a standalone application.
